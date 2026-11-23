@@ -99,5 +99,5 @@ Open to (uncomment and edit when needed):
 <p align="center">
   <sub>Off the keyboard: music (always), motorsport and racing games.</sub>
   <br /><br />
-  <a href="https://valid.cpuid.com/hw2uyaqh"><img src="https://valid.cpuid.com/cache/banner/hw2uyaqh.png" alt="CPU-Z Validator" /></a>
+  <a href="https://valid.cpuid.com/fjacv6ei"><img src="https://valid.cpuid.com/cache/banner/fjacv6ei.png" alt="CPU-Z Validator" /></a>
 </p>
