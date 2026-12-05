@@ -9,7 +9,7 @@ Open to (uncomment and edit when needed):
 
 <p align="center">
   Computer Engineering student at <a href="https://www.unimore.it/">UniMoRe</a>, graduating 2027.<br />
-  I build <b>Rust + Tauri</b> desktop apps, self-hosted tools, and hackathon projects that make the podium.
+  I build <b>Rust</b> desktop apps (GPUI & Tauri), self-hosted tools, and hackathon projects that make the podium.
 </p>
 
 <p align="center">
@@ -25,32 +25,32 @@ Open to (uncomment and edit when needed):
 
 ## Selected work
 
-### 🧪 Oxide
+### 🧪 Oxide <sub>v1.0.3</sub>
 
-<sub>Desktop app for agentic engineering — co-developed with <a href="https://github.com/cavallinilorenzo">Lorenzo Cavallini</a></sub>
+<sub>Native desktop terminal for GitHub Projects — co-developed with <a href="https://github.com/cavallinilorenzo">Lorenzo Cavallini</a></sub>
 
-- 🎯 **Problem:** every coding agent lives in its own CLI, with its own workflow.
-- 🔨 **Built:** one chat to run coding agents, switching between installed provider CLIs, with Git and GitHub integrations.
-- 🧰 **Stack:** `Rust` · `Tauri` · `TypeScript`
+- 🎯 **Problem:** jumping between plain terminals, GitHub Issues/PRs, and an editor breaks focus when working across repositories.
+- 🔨 **Built:** a native **Rust + GPUI** desktop terminal that knows your GitHub Projects—open clean terminals that follow their folder into Projects with `cd`, Warp-like command blocks, built-in GitHub Issues & PRs (via `gh`), a native GPUI code editor with tree-sitter syntax highlighting and LSP support, and signed auto-updates across macOS, Windows, and Linux.
+- 🧰 **Stack:** `Rust` · `GPUI` · `tree-sitter` · `LSP` · `GitHub CLI`
 
-[View repository →](https://github.com/cavallinilorenzo/oxide)
+[View repository →](https://github.com/getoxide/oxide) · [Website →](https://getoxide.dev)
 
-### 🎧 scrobbl.rs
+### 🎧 scrobbl.rs <sub>v1.0.0</sub>
 
 <sub>Personal project · self-hosted web app</sub>
 
 - 🎯 **Problem:** Spotify keeps your listening history to itself; I wanted a complete, searchable archive that I own.
-- 🔨 **Built:** a single-owner listening archive with owner authentication, background collection of Spotify listens, Spotify extended-history and ListenBrainz imports, rankings, activity charts, searchable history and local AI. Runs locally or with Docker on a persistent data directory.
+- 🔨 **Built:** a single-owner listening archive (single Rust binary with embedded React UI, or Docker) with owner authentication, background Spotify collection, Spotify extended-history & ListenBrainz imports, customizable widgets, ratings, rankings, activity charts, searchable history, and local Qwen3.5 SQL ("Ask your archive") with optional Vulkan GPU offload.
 - 🧰 **Stack:** `Rust` · `React` · `TypeScript` · `SQLite` · `Docker` · `Spotify API`
 
-[View repository →](https://github.com/itsmrma/scrobbl-rs)
+[View repository →](https://github.com/itsmrma/scrobbl-rs) · [Website →](https://scrobblrs.benassimatteo.dev)
 
 ### 🎬 SyncForge <sub><!-- auto-sync:syncforge-version -->v3.5.4<!-- /auto-sync:syncforge-version --></sub>
 
 <sub>Personal project · cross-platform desktop app</sub>
 
 - 🎯 **Problem:** syncing audio tracks and subtitles to a different release of the same video by hand is slow and error-prone.
-- 🔨 **Built:** 6 modular workflows, including pure-Rust FFT waveform cross-correlation (WaveSync), external & embedded subtitle alignment, lossless remuxing and MKV metadata editing, with batch processing, live logs and standalone releases.
+- 🔨 **Built:** 7 modular workflows, a headless CLI (`syncforge-cli`), OpenSubtitles search, `mpv` sync preview, and an MCP server, alongside pure-Rust FFT waveform cross-correlation (WaveSync), external & embedded subtitle alignment, lossless remuxing and MKV metadata editing, with batch processing and signed auto-updates.
 - 🧰 <!-- auto-sync:syncforge-stack -->**Stack:** `JavaScript` · `Rust` · `Tauri v2` · `React` · `MUI` · `FFmpeg` · `MKVToolNix` · `ffsubsync`<!-- /auto-sync:syncforge-stack -->
 
 [View repository →](https://github.com/itsmrma/SyncForge)
@@ -75,8 +75,8 @@ Open to (uncomment and edit when needed):
 ## More projects
 
 - 🎮 **[AMD Fan Control](https://github.com/itsmrma/amd-fan-control)**: AMD GPU fan curves on Windows with telemetry, Zero RPM controls and safe restore.<br><sub>**Stack:** `Rust` · `Tauri` · `TypeScript`</sub>
-- 🌀 **[Viessmann Dashboard](https://github.com/itsmrma/viesmann-dashboard-hass)**: Home Assistant add-on combining ViCare entities and direct Viessmann 2701 polling.<br><sub>**Stack:** `Python` · `JavaScript`</sub>
-- 🎵 **[Spotify History Analyzer](https://github.com/itsmrma/spotify-history-analyzer)**: private, client-side explorer for Spotify extended history.<br><sub><!-- auto-sync:spotify-stack -->**Stack:** `JavaScript` · `Material Design 3` · `Chart.js` · `JSZip` · `Playwright`<!-- /auto-sync:spotify-stack --></sub>
+- 🌀 **[Viessmann Dashboard](https://github.com/itsmrma/viesmann-dashboard-hass)**: Home Assistant add-on combining ViCare entities and direct Viessmann 2701 polling, with room & system views, 24h charts and custom themes.<br><sub>**Stack:** `Python` · `JavaScript`</sub>
+- 🎵 **[Spotify History Analyzer](https://github.com/itsmrma/spotify-history-analyzer)**: private, client-side explorer for Spotify extended history with ListenBrainz, Last.fm and Maloja imports.<br><sub><!-- auto-sync:spotify-stack -->**Stack:** `JavaScript` · `Material Design 3` · `Chart.js` · `JSZip` · `Playwright`<!-- /auto-sync:spotify-stack --></sub>
 
 <details>
 <summary><b>University & high school projects</b></summary>
