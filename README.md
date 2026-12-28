@@ -45,7 +45,7 @@ Open to (uncomment and edit when needed):
 
 [View repository →](https://github.com/itsmrma/scrobbl-rs) · [Website →](https://scrobblrs.benassimatteo.dev)
 
-### 🎬 SyncForge <sub><!-- auto-sync:syncforge-version -->v3.5.4<!-- /auto-sync:syncforge-version --></sub>
+### 🎬 SyncForge <sub><!-- auto-sync:syncforge-version -->v3.5.5<!-- /auto-sync:syncforge-version --></sub>
 
 <sub>Personal project · cross-platform desktop app</sub>
 
